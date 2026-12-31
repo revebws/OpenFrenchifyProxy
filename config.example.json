@@ -1,0 +1,56 @@
+{
+  "auth": "microsoft",
+  "host": "frenchify.hypixel.net",
+  "port": 25565,
+  "version": "1.8.9",
+  "enableFlagSounds": true,
+  "autoWhoEnabled": true,
+  "hypixelApiKey": "",
+  "seraphApiKey": "",
+  "winstreakKey": "",
+  "auroraApiKey": "",
+  "overlayGamemode": "bedwars",
+  "overlay": {
+    "mode": "all"
+  },
+  "OverlayEnabled": true,
+  "flagSniperEnabled": false,
+  "flagHackerEnabled": true,
+  "noSlowEnabled": true,
+  "nickMode": "ALL",
+  "friendNick": "",
+  "blacklistEnabled": true,
+  "freshEnabled": true,
+  "numberDenickerEnabled": true,
+  "numberDenicker": {
+    "finals": {
+      "range": 200,
+      "max": 5
+    },
+    "beds": {
+      "range": 200,
+      "max": 5
+    }
+  },
+  "featureToggles": {
+    "ping": {
+      "nametag": false
+    },
+    "seraph": {
+      "nametag": true
+    },
+    "flags": {
+      "nametag": true
+    }
+  },
+  "scaffoldEnabled": true,
+  "legitScaffEnabled": true,
+  "nukerEnabled": false,
+  "autoglEnabled": false,
+  "glMessage": "gl mate",
+  "partyTrackerEnabled": true,
+  "minStars": 100,
+  "minFkdr": 1,
+  "debugEnabled": false,
+  "chatCleanerEnabled": true
+}

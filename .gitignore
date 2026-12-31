@@ -1,0 +1,23 @@
+node_modules/
+dist/
+
+# Contains personal API keys
+/config.json
+/config.json.*
+*.bak
+.env*
+
+# Binaries and caches
+*.exe
+Frenchify4.0-*
+cache/
+*.log
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Configs saved from in game (API keys included)
+/config/*
+!/config/known-nicks.json

@@ -1,0 +1,40 @@
+const TAG_RENDER_CONFIG = {
+  Sniper: { color: 'dark_red', text: 'S' },
+  'Possible Sniper': { color: 'gold', text: 'PS' },
+  'Potential Sniper': { color: 'gold', text: 'PS' },
+  Alt: { color: 'yellow', text: 'Alt' },
+  'Legit Sniper': { color: 'yellow', text: 'LS' },
+  'Legit Sniping': { color: 'yellow', text: 'LS' },
+  'Confirmed Cheater': { color: 'dark_red', text: 'C' },
+  'Blatant Cheater': { color: 'dark_red', text: 'BC' },
+  'Closet Cheater': { color: 'red', text: 'CC' },
+  Caution: { color: 'gold', text: '!' },
+  Account: { color: 'gray', text: 'i' },
+  Info: { color: 'gray', text: 'i' },
+  Cheater: { color: 'dark_red', text: 'C' },
+  Beamed: { color: 'gold', text: 'R' },
+  Risky: { color: 'gold', text: 'R' },
+  Bot: { color: 'gray', text: 'B' },
+  Annoying: { color: 'yellow', text: 'A' },
+  Sniping: { color: 'dark_red', text: 'S' },
+  'Blatant Cheating': { color: 'dark_red', text: 'BC' },
+  'Closet Cheating': { color: 'red', text: 'CC' },
+};
+const MC_COLOR_CODE = {
+  dark_red: '§4',
+  gold: '§6',
+  yellow: '§e',
+  red: '§c',
+  gray: '§7',
+  dark_green: '§2',
+  dark_aqua: '§3',
+  white: '§f',
+};
+const FLAG_COLORS = {
+  Autoblock: 'dark_red',
+  NoSlow: 'dark_purple',
+  Scaffold: 'light_purple',
+  LegitScaff: 'yellow',
+  Nuker: 'gold',
+};
+module.exports = { TAG_RENDER_CONFIG, MC_COLOR_CODE, FLAG_COLORS };
