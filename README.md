@@ -1,6 +1,7 @@
 # OpenFrenchifyProxy
 
 Local Minecraft 1.8.9 proxy for Hypixel: stats overlay (Bed Wars, SkyWars, Duels), blacklist alerts, ping, nick detection, party tracking and more.
+For support : https://discord.gg/BZ8B5QvyjY
 
 > **Discontinued project.** This repository is an archive: no support or updates are planned. Using a proxy on Hypixel is at your own risk.
 
